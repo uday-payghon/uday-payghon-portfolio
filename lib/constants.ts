@@ -33,7 +33,7 @@ export const profile = {
   phone: "+91 9373117712",
   institution: "Govt. Poly Ambad",
   website: "https://www.cyberuday.com",
-  githubUrl: "https://github.com/udaypayghon",
+  githubUrl: "https://github.com/uday-payghon/",
   linkedinUrl: "https://www.linkedin.com",
   leetcodeUrl: "https://leetcode.com",
   tagline: "App, Web & Cyber Security Developer",
