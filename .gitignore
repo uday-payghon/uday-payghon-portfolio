@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+*.tsbuildinfo
+
+# Firebase cache and logs
+.firebase/
+firepit-log.txt
+firebase-debug.log*
+
+# Local environment files
+.env
+.env*.local
+
+# macOS files
+.DS_Store
